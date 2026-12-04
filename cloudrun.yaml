@@ -30,7 +30,7 @@ spec:
       - image: frontend
         env:
           - name: BACKEND_URL
-            value: "https://sbgcrun-backend-238717442778.asia-northeast1.run.app # FIXME: Change BACKEND_URL value after backend resources is created
+            value: "https://sbgcrun-backend-238717442778.asia-northeast1.run.app"
         ports:
         - name: http1
           containerPort: 8080
